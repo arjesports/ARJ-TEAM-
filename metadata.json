@@ -1,0 +1,7 @@
+{
+  "name": "ARJ TEAM",
+  "description": "A comprehensive financial services and bill payment application enhanced with powerful Gemini AI features for a modern user experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
